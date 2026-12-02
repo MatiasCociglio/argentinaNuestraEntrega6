@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Argentina Nuestra | Inicio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="./styles/styles.css">
+</head>
+
+<body class="body">
+    <header>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid">
+                <img src="./img/logoRepublicaArgentina.jpg" class="imagenLogo"
+                    alt="logo de la pagina web Argentina Nuestra">
+                <button class="navbar-toggler boton" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav navList">
+                        <li class="nav-item">
+                            <a class="nav-link enlace" aria-current="page" href="#">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link enlace" href="./pages/turismo.html">Turismo</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link enlace" href="./pages/comidas.html">Comidas Tipicas</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link enlace" href="./pages/historia.html">Historia</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link enlace" href="./pages/florayfauna.html">Flora y Fauna</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main class="layoutGridBootstrap">
+        <section class="section seccion1">
+            <h1 class="h1">Argentina Nuestra: Pasión, Naturaleza y Cultura</h1>
+            <p class="p">Bienvenidos a un viaje fascinante por el corazón del fin del mundo. La Argentina no es solo un
+                destino en
+                el mapa; es una experiencia que despierta los sentidos, desde el ritmo vibrante de sus ciudades hasta la
+                inmensidad silvestre de sus paisajes patagónicos y subtropicales.</p>
+        </section>
+        <section class="contenedorGrid seccion2">
+            <h2 class="h2 gridFila1">Radiografía del País: Datos Esenciales</h2>
+            <p class="p gridCelda1">Ubicación y Extensión: Ubicada en el extremo sur de Sudamérica, es el octavo país
+                más grande
+                del mundo y el segundo de habla hispana. Su territorio se extiende desde la cordillera de los Andes
+                hasta el océano Atlántico.</p>
+            <p class="p gridCelda2">Diversidad Geográfica: Alberga algunos de los paisajes más contrastantes del
+                planeta, incluyendo los
+                imponentes glaciares de la Patagonia, las imponentes Cataratas del Iguazú en el noreste, los viñedos
+                de altura en Cuyo y la vasta llanura pampeana.</p>
+            <p class="p gridCelda3">Identidad y Cultura: Una tierra de profundas raíces culturales donde conviven las
+                tradiciones
+                gauchescas con la vanguardia urbana, famosa mundialmente por su tango, su literatura, su gastronomía
+                y su pasión por el fútbol.</p>
+            <p class="p gridCelda4">Población y Capital: Con una población multicultural moldeada por una rica historia
+                de inmigración,
+                tiene como capital a la Ciudad Autónoma de Buenos Aires, un centro cultural y financiero de
+                referencia internacional.</p>
+        </section>
+        <div id="carousel" class="carousel slide gridCarousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carousel" data-bs-slide-to="0" class="active boton"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carousel" data-bs-slide-to="1" class="boton"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carousel" data-bs-slide-to="2" class="boton"
+                    aria-label="Slide 3"></button>
+                <button type="button" data-bs-target="#carousel" data-bs-slide-to="3" class="boton"
+                    aria-label="Slide 4"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="./img/catarataDelIguazuCarousel.png" class="d-block w-100"
+                        alt="Vista panorámica de las Cataratas del Iguazú rodeadas por la selva misionera, con múltiples saltos de agua y abundante vegetación.">
+                </div>
+                <div class="carousel-item">
+                    <img src="./img/obeliscoCarousel.png" class="d-block w-100"
+                        alt="Panorámica urbana de Buenos Aires al atardecer con el Obelisco en el centro y la avenida principal rodeada de edificios históricos y modernos.">
+                </div>
+                <div class="carousel-item">
+                    <img src="./img/peritoMorenoCarousel.png" class="d-block w-100"
+                        alt="Vista panorámica del glaciar Perito Moreno en la Patagonia argentina, con montañas nevadas, lago turquesa y bloques de hielo.">
+                </div>
+                <div class="carousel-item">
+                    <img src="./img/quebradaDeHumahuacaCarousel.png" class="d-block w-100"
+                        alt="Panorámica de la Quebrada de Humahuaca con cerros de colores, cactus y un pueblo andino rodeado de vegetación.">
+                </div>
+            </div>
+            <button class="carousel-control-prev boton" type="button" data-bs-target="#carousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next boton" type="button" data-bs-target="#carousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Siguiente</span>
+            </button>
+        </div>
+        <section class="card gridCard bootsCard">
+            <img src="./img/banderaArgentina.webp" class="card-img-top" alt="Bandera argentina flameando en el cielo">
+            <div class="card-body">
+                <h3 class="card-title h3">Descubre la Argentina</h3>
+                <p class="card-text p">Desde los glaciares de la Patagonia hasta la vibrante Buenos Aires, Argentina te
+                    espera. Vive experiencia inolvidables, disfruta de nuestra culta, paisajes unicos</p>
+                <a href="#foot" class="btn btn-primary boton">Visita las redes sociales</a>
+            </div>
+        </section>
+        <section class="section seccion3">
+            <h3 class="h3">Aspectos Fundamentales y Representativos de la Argentina</h3>
+            <nav>
+                <ul class="mainUl">
+                    <li><a class="enlace" href="#gastronomia">Su Gastronomia y Cultura del Asado</a></li>
+                    <li><a class="enlace" href="#naturaleza">Su Naturaleza y Paisajes Excepcionales</a></li>
+                    <li><a class="enlace" href="#cultura">El Tango y la Identidad Cultural</a></li>
+                    <li><a class="enlace" href="#videoInicio">Breve Video</a></li>
+                </ul>
+            </nav>
+            <article class="article" id="gastronomia">
+                <h4 class="h4">Su Gastronomia y Cultura del Asado</h4>
+                <figure class="figure"><img class="imagen" src="./img/gastronomia.jpg"
+                        alt="Cortes de carne bovina, chorizos y provoleta dorándose a las brasas sobre una parrilla tradicional argentina">
+                    <figcaption>El asado a la parrilla, pilar indispensable de la gastronomía y las
+                        reuniones familiares
+                        en Argentina</figcaption>
+                </figure>
+                <p class="p">La gastronomía argentina destaca internacionalmente por su alta calidad en carnes vacunas y
+                    por el
+                    asado como un ritual social único. Más que una simple comida, el asado representa un punto de
+                    encuentro semanal entre familiares y amigos alrededor del fuego y las brasas. Acompañado
+                    tradicionalmente por chimichurri, empanadas y un buen vino Malbec, este encuentro culinario refleja
+                    la calidez y el espíritu hospitalario que caracterizan a la sociedad argentina</p>
+
+            </article>
+            <article class="article" id="naturaleza">
+                <h4 class="h4">Su Naturaleza y Paisajes Excepcionales</h4>
+                <figure class="figure"><img class="imagen" src="./img/naturaleza.png"
+                        alt="Composición panorámica de los principales paisajes naturales de Argentina, con montañas patagónicas nevadas, un glaciar sobre aguas turquesas, las cataratas rodeadas de selva y una llama observando el paisaje al atardecer">
+                    <figcaption>Argentina: naturaleza sin límites, paisajes que inspiran y emocionan
+                    </figcaption>
+                </figure>
+                <p class="p">Explora la extraordinaria diversidad natural de Argentina a través de paisajes que combinan
+                    montañas
+                    majestuosas, glaciares imponentes, selvas exuberantes y lagos cristalinos. Una invitación a
+                    descubrir destinos únicos donde la naturaleza se expresa en toda su magnitud.
+                </p>
+            </article>
+            <article class="article" id="cultura">
+                <h4 class="h4">El Tango y la Identidad Cultural</h4>
+                <figure class="figure"><img class="imagen" src="./img/cultura.jpg"
+                        alt="Pareja bailando tango con elegancia en una calle empedrada del pintoresco barrio de Caminito en Buenos Aires">
+                    <figcaption>Pareja ejecutando un baile de tango en un rincón tradicional de
+                        Buenos Aires
+                    </figcaption>
+                </figure>
+                <p class="p">Nacido a orillas del Río de la Plata a fines del siglo XIX, el tango es una de las
+                    expresiones
+                    culturales más emblemáticas de Argentina, declarada Patrimonio Cultural Inmaterial de la Humanidad.
+                    Fusionando música, poesía y una danza llena de pasión y elegancia, el tango evoca la historia, la
+                    nostalgia y la vida urbana del país. Su presencia viva en las tradicionales milongas y escenarios de
+                    Buenos Aires continúa deslumbrando y conectando a personas de todo el mundo</p>
+            </article>
+            <video class="video" controls id="videoInicio">
+                <source src="./videos/videoInicio.mp4" type="video/mp4" />
+                <source src="./videos/videoInicio.webm" type="video/webm" />
+                <p class="p">Tu navegador no admite video html. Aqui tienes un <a href="./videos/videoInicio.mp4"
+                        download="./videos/videoInicio.mp4">enlace al
+                        video</a></p>
+            </video>
+        </section>
+    </main>
+    <footer class="footer" id="foot">
+        <p class="p">&copy; Matias Juan Cociglio</p>
+        <div>
+            <a href="https://www.instagram.com/Argentina/" target="_blank"><img class="enlaceRedes"
+                    src="./img/instagram.png" alt="Logo de Instagram que redirecciona a su direccion"></a>
+            <a href="https://www.facebook.com/groups/descubreargentina" target="_blank"><img class="enlaceRedes"
+                    src="./img/facebook.png" alt="Logo de Facebook que redirecciona a su direccion"></a>
+            <a href="https://www.tiktok.com/@.argentina.._" target="_blank"><img class="enlaceRedes"
+                    src="./img/tiktok.png" alt="Logo de TikTok que redirecciona a su direccion"></a>
+            <a href="https://x.com/Argentina/status/2105096493510307966" target="_blank"><img class="enlaceRedes"
+                    src="./img/x.png" alt="Logo de x que redirecciona a su sitio"></a>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
