@@ -96,7 +96,7 @@
     background-color: var(--color-hover-focus);
 }
 
-.bootsCard .boton:active,
+
 .boton:active {
     background-color: var(--color-active);
 }
