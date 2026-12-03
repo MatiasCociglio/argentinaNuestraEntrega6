@@ -101,6 +101,28 @@
     background-color: var(--color-active);
 }
 
+
+/* Boton Card */
+
+
+.botonCard {
+    transition: background-color 0.5s ease-out;
+    background-color: var(--color-principal);
+    color: var(--color-secundario)
+}
+
+.botonCard:focus,
+.botonCard:hover {
+    background-color: var(--color-hover-focus);
+    color: var(--color-secundario);
+}
+
+.bootsCard .botonCard:active {
+    background-color: var(--color-active);
+    color: var(--color-secundario);
+}
+
+
 /* Enlaces Redes */
 .enlaceRedes {
     transition: background-color 0.5s ease-out;
