@@ -204,13 +204,14 @@
 .layoutGridBootstrap {
     display: grid;
     grid-template-columns: 1fr;
-    grid-template-rows: 0.4fr 0.8fr 0.085fr 0.3fr 2.9fr;
+    grid-template-rows: 0.4fr 1.05fr 0.075fr 3.15fr 0.4fr 0.35fr;
     grid-template-areas:
         "seccion1"
         "seccion2"
         "carousel"
-        "card"
-        "seccion3";
+        "seccion3"
+        "middleCard"
+        "card";
     gap: 0.3rem;
 }
 
@@ -228,6 +229,10 @@
 
 .gridCarousel {
     grid-area: carousel;
+}
+
+.middleCard {
+    grid-area: middleCard;
 }
 
 .gridCard {
@@ -334,12 +339,12 @@
     .layoutGridBootstrap {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
-        grid-template-rows: 0.2fr 0.1fr 0.1fr 2fr;
+        grid-template-rows: 0.2fr 0.1fr 2fr 0.3fr;
         grid-template-areas:
             "seccion1 seccion2 seccion2"
             "carousel carousel carousel"
-            "card card card"
-            "seccion3 seccion3 seccion3";
+            "seccion3 seccion3 seccion3"
+            "middleCard vacio card";
         gap: 1rem;
     }
 
@@ -373,13 +378,15 @@
     .layoutGridBootstrap {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
-        grid-template-rows: 0.2fr 0.1fr 2fr;
+        grid-template-rows: 0.2fr 0.1fr 2fr 0.3fr;
         grid-template-areas:
             "seccion1 seccion2 seccion2"
-            "carousel carousel card"
-            "seccion3 seccion3 seccion3";
+            "carousel carousel carousel"
+            "seccion3 seccion3 seccion3"
+            "middleCard card card";
         gap: 1rem;
     }
+
 
     .contenedorGrid {
         display: grid;
