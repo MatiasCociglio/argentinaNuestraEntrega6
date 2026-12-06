@@ -384,9 +384,6 @@
     }
 
 
-    .footer {
-        gap: 1.5rem;
-    }
 }
 
 
@@ -406,7 +403,6 @@
             "carousel carousel carousel"
             "seccion3 seccion3 seccion3"
             "middleCard card card";
-        gap: 1rem;
     }
 
 
@@ -417,7 +413,6 @@
         grid-template-areas:
             "fila1 fila1 fila1 fila1"
             "celda1 celda2 celda3 celda4";
-        gap: 1rem;
     }
 
     .footer {
