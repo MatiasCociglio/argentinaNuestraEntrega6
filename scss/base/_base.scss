@@ -1,0 +1,297 @@
+@use "../utilities/variables" as *;
+/* Estilos Generales */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.body {
+    color: $color-principal;
+    background: $gradient-color;
+}
+
+
+/* Titulos */
+.h1 {
+    font-weight: 700;
+    font-size: 2.5rem;
+}
+
+.h2 {
+    font-weight: 628;
+    font-size: 2.25rem;
+}
+
+.h3 {
+    font-weight: 586;
+    font-size: 2rem;
+}
+
+.h4 {
+    font-weight: 544;
+    font-size: 1.75rem;
+}
+
+.h5 {
+    font-weight: 502;
+    font-size: 1.5rem;
+}
+
+.h6 {
+    font-weight: 460;
+    font-size: 1.25rem;
+}
+
+/* Parrafos */
+.p {
+    font-weight: 400;
+    font-size: 1rem;
+}
+
+/* Enlaces */
+.enlace {
+    color: $color-principal;
+    transition: color $transition-time ease-out;
+
+    &:visited {
+        color: $color-visited;
+    }
+
+    &:hover,
+    &:focus {
+        color: $color-hover-focus;
+    }
+
+    &:active {
+        color: $color-active;
+    }
+}
+
+
+
+.section {
+    padding: $padding-px;
+    margin-bottom: 0.3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.article {
+    padding: 0.75rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.video,
+.videoGrande {
+    width: 16rem;
+}
+
+
+.imagen,
+.imagenComidas {
+    width: 15rem;
+}
+
+
+.figure {
+    margin-bottom: 0.9rem;
+}
+
+
+.mainUl {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.2rem;
+    list-style-type: none;
+}
+
+/* Grid */
+
+
+.layoutGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 0.2fr 0.5fr 0.1fr 2.3fr;
+    grid-template-areas:
+        "seccion1"
+        "seccion2"
+        "carousel"
+        "seccion3";
+    gap: 0.3rem;
+}
+
+.layoutGridBootstrap {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 0.4fr 1.05fr 0.075fr 3.15fr 0.4fr 0.35fr;
+    grid-template-areas:
+        "seccion1"
+        "seccion2"
+        "carousel"
+        "seccion3"
+        "middleCard"
+        "card";
+    gap: 0.3rem;
+}
+
+.seccion1 {
+    grid-area: seccion1;
+}
+
+.seccion2 {
+    grid-area: seccion2;
+}
+
+.seccion3 {
+    grid-area: seccion3;
+}
+
+.gridCarousel {
+    grid-area: carousel;
+}
+
+.middleCard {
+    grid-area: middleCard;
+}
+
+.gridCard {
+    grid-area: card;
+}
+
+.contenedorGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 0.1fr 0.7fr 0.6fr 0.5fr 0.5fr;
+    grid-template-areas:
+        "fila1"
+        "celda1"
+        "celda2"
+        "celda3"
+        "celda4";
+    gap: 0.4rem;
+    padding: $padding-px;
+}
+
+.gridFila1 {
+    grid-area: fila1;
+}
+
+
+.gridCelda1 {
+    grid-area: celda1;
+}
+
+.gridCelda2 {
+    grid-area: celda2;
+}
+
+.gridCelda3 {
+    grid-area: celda3;
+}
+
+.gridCelda4 {
+    grid-area: celda4;
+}
+
+@media (min-width: 768px) {
+
+
+    .mainUl {
+        gap: 1.5rem;
+    }
+
+    .article {
+        padding: $padding-px;
+    }
+
+    .figure {
+        margin-bottom: 0;
+        padding: $padding-px;
+    }
+
+    .imagen {
+        width: 42rem;
+    }
+
+    .video {
+        padding: $padding-px;
+        width: 31rem;
+    }
+
+    .videoGrande {
+        padding: $padding-px;
+        width: 18rem;
+    }
+
+    .layoutGrid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: 0.5fr 0.25fr 2.6fr;
+        grid-template-areas:
+            "seccion1 seccion2 seccion2"
+            "carousel carousel carousel"
+            "seccion3 seccion3 seccion3";
+        gap: 1rem;
+    }
+
+    .layoutGridBootstrap {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: 0.2fr 0.1fr 2fr 0.3fr;
+        grid-template-areas:
+            "seccion1 seccion2 seccion2"
+            "carousel carousel carousel"
+            "seccion3 seccion3 seccion3"
+            "middleCard vacio card";
+        gap: 1rem;
+    }
+
+    .contenedorGrid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: 0.3fr repeat(2, 1fr);
+        grid-template-areas:
+            "fila1 fila1"
+            "celda1 celda2"
+            "celda3 celda4";
+        gap: 1rem;
+        padding: $padding-px;
+        margin-bottom: 0.3rem;
+    }
+}
+
+
+@media (min-width: 1024px) {
+
+    .layoutGridBootstrap {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: 0.2fr 0.1fr 2fr 0.3fr;
+        grid-template-areas:
+            "seccion1 seccion2 seccion2"
+            "carousel carousel carousel"
+            "seccion3 seccion3 seccion3"
+            "middleCard card card";
+    }
+
+
+    .contenedorGrid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: 0.05fr 1fr;
+        grid-template-areas:
+            "fila1 fila1 fila1 fila1"
+            "celda1 celda2 celda3 celda4";
+    }
+}
