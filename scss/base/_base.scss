@@ -111,22 +111,11 @@
 /* Grid */
 
 
-.layoutGrid {
-    display: grid;
-    grid-template-columns: 1fr;
-    grid-template-rows: 0.2fr 0.5fr 0.1fr 2.3fr;
-    grid-template-areas:
-        "seccion1"
-        "seccion2"
-        "carousel"
-        "seccion3";
-    gap: 0.3rem;
-}
 
 .layoutGridBootstrap {
     display: grid;
     grid-template-columns: 1fr;
-    grid-template-rows: 0.4fr 1.05fr 0.075fr 3.15fr 0.4fr 0.35fr;
+    grid-template-rows: 0.4fr 0.8fr 0.075fr 2.6fr 0.4fr 0.35fr;
     grid-template-areas:
         "seccion1"
         "seccion2"
@@ -226,16 +215,7 @@
         width: 18rem;
     }
 
-    .layoutGrid {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        grid-template-rows: 0.5fr 0.25fr 2.6fr;
-        grid-template-areas:
-            "seccion1 seccion2 seccion2"
-            "carousel carousel carousel"
-            "seccion3 seccion3 seccion3";
-        gap: 1rem;
-    }
+
 
     .layoutGridBootstrap {
         display: grid;
