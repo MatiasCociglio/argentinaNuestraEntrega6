@@ -70,6 +70,23 @@
     }
 }
 
+.animacion {
+    &:hover {
+        animation: sombra $transition-time ease-out both;
+    }
+}
+
+
+@keyframes sombra {
+    from {
+        text-shadow: 0 0 0 rgba(0, 0, 0, 0);
+    }
+
+    to {
+        text-shadow: 0 0 20px rgba(0, 0, 0, 1);
+    }
+}
+
 
 
 .section {
