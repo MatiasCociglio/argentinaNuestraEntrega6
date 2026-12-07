@@ -11,3 +11,11 @@
     grid-template-rows: $rows;
     grid-template-areas: $areas;
 }
+
+%flex-form {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.3rem;
+}

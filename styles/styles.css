@@ -4,6 +4,14 @@
   font-family: "Roboto", sans-serif;
 }
 
+.section, .article {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.3rem;
+}
+
 /* Estilos Generales */
 * {
   margin: 0;
@@ -71,20 +79,10 @@
 .section {
   padding: 20px;
   margin-bottom: 0.3rem;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  align-items: center;
-  gap: 0.3rem;
 }
 
 .article {
   padding: 0.75rem;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  align-items: center;
-  gap: 0.3rem;
 }
 
 .video,

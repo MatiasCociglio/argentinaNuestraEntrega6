@@ -73,16 +73,14 @@
 
 
 .section {
-    padding: $padding-px;
+    padding: 20px;
     margin-bottom: 0.3rem;
-    @include flex(column, space-between, center);
-    gap: 0.3rem;
+    @extend %flex-form;
 }
 
 .article {
     padding: 0.75rem;
-    @include flex (column, space-between, center);
-    gap: 0.3rem;
+    @extend %flex-form;
 }
 
 .video,
