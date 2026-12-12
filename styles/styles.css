@@ -88,6 +88,18 @@
     text-shadow: 0 0 20px rgb(0, 0, 0);
   }
 }
+.elevacion {
+  animation: elevar 0.4s ease-out both;
+}
+
+@keyframes elevar {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-20px);
+  }
+}
 .section {
   padding: 20px;
   margin-bottom: 0.3rem;
