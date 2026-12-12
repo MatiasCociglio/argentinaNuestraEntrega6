@@ -291,6 +291,18 @@
   gap: 1.5rem;
 }
 
+.rotacion:hover {
+  animation: rotar 0.7s ease-out;
+}
+
+@keyframes rotar {
+  from {
+    transform: rotate(0);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
 @media (min-width: 1024px) {
   .footer {
     flex-direction: row;
