@@ -8,5 +8,13 @@ Proyecto web dedicado a difundir la identidad cultural, geográfica e histórica
 - Flora y fauna nativas: especies y ecosistemas representativos.
 - Hitos históricos: acontecimientos clave de la historia argentina.
 
+## Compilación de Sass
+
+Para compilar los estilos de Sass a CSS, ejecutá:
+
+```bash
+sass --watch ./scss/main.scss ./styles/styles.css       
+
 ## Direccion
 https://matiascociglio.github.io/argentinaNuestraEntrega6/
+
