@@ -17,38 +17,38 @@
 /* Titulos */
 .h1 {
     font-weight: 700;
-    font-size: 2.5rem;
+    font-size: $font-rem*10;
 }
 
 .h2 {
     font-weight: 628;
-    font-size: 2.25rem;
+    font-size: $font-rem*9;
 }
 
 .h3 {
     font-weight: 586;
-    font-size: 2rem;
+    font-size: $font-rem*8;
 }
 
 .h4 {
     font-weight: 544;
-    font-size: 1.75rem;
+    font-size: $font-rem*7;
 }
 
 .h5 {
     font-weight: 502;
-    font-size: 1.5rem;
+    font-size: $font-rem*6;
 }
 
 .h6 {
     font-weight: 460;
-    font-size: 1.25rem;
+    font-size: $font-rem*5;
 }
 
 /* Parrafos */
 .p {
     font-weight: 400;
-    font-size: 1rem;
+    font-size: $font-rem*4;
 }
 
 /* Enlaces */
