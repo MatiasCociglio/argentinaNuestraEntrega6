@@ -95,8 +95,26 @@
     from {
         transform: translateY(0);
     }
+
     to {
         transform: translateY(-20px);
+    }
+}
+
+.escalamiento {
+    &:hover {
+        animation: escalar 0.4s ease-out both;
+    }
+
+}
+
+@keyframes escalar {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.1);
     }
 }
 
